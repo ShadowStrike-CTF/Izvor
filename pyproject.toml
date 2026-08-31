@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "izvor"
+version = "0.0.1"
+description = "Intelligence feed aggregation tool. by Strategos."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Proprietary"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: Other/Proprietary License",
+    "Operating System :: Microsoft :: Windows",
+]
+
+[project.urls]
+Homepage = "https://strategos.au"
+Source = "https://github.com/ShadowStrike-CTF/izvor"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/izvor"]
+
+# © 2026 Strategos Pty Ltd. All rights reserved.
+# Aut Viam Inveniam Aut Faciam
